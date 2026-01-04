@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Chat",
+  "description": "A feature-rich chat application that allows users to manage contacts, customize their profile, and engage in text, audio, and video conversations. This application provides a seamless communication experience with an intuitive and visually appealing interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

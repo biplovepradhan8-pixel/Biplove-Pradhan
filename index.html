@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Chat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .app-container {
+        width: 512px;
+        height: 512px;
+        border-radius: 24px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+        border: 1px solid #d1d5db; /* border-gray-300 */
+        display: flex;
+        flex-direction: column;
+      }
+      .dark .app-container {
+        border: 1px solid #374151; /* dark:border-gray-700 */
+      }
+      #root {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+</head>
+  <body class="bg-gray-100 dark:bg-gray-900">
+    <div class="app-container">
+        <div id="root"></div>
+    </div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
